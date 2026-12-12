@@ -37,11 +37,19 @@ Cybersecurity professional certified by Google. Skilled in Python, Linux, SQL, S
 - Incident detection & response
 - SIEM tools & Intrusion Detection Systems (IDS)
 
+**Tools (covered in Google Cybersecurity Certificate)**
+- 🌐 **Nmap** — network scanning & enumeration
+- 📡 **Wireshark** — packet capture & traffic analysis
+- 📊 **Splunk** — SIEM log analysis & monitoring
+- 🚨 **Suricata** — intrusion detection (IDS)
+- 💻 **Linux** — command line for security tasks
+- 🗄️ **SQL** — database queries & analysis
+- 🐍 **Python** — automation & scripting
+- 🔎 **Chronicle** — threat hunting & security analytics
+
 **Technical**
-- Python (automation & scripting)
-- Linux (command line)
-- SQL (queries & database analysis)
 - Network security fundamentals
+- Security log analysis & detection workflows
 
 **Hands-On Practice**
 - TryHackMe labs (ongoing)
@@ -59,10 +67,7 @@ Cybersecurity professional certified by Google. Skilled in Python, Linux, SQL, S
 
 ## 📫 Connect With Me
 
-- 📧 Email: *[add your email]*
+- 📧 Email: cyberabdullaturki@gmail.com
 
 ---
 
-&lt;p align="center"&gt;
-  &lt;i&gt;"Security is not a product, but a process."&lt;/i&gt; 🔐
-&lt;/p&gt;
