@@ -3,10 +3,6 @@ Cybersecurity professional certified by Google. Skilled in Python, Linux, SQL, S
 
 
 
-&lt;h1 align="center"&gt;Hi, I'm Abdullah Alaswad 👋&lt;/h1&gt;
-&lt;p align="center"&gt;
-  &lt;b&gt;Cybersecurity enthusiast focused on hands-on learning and security fundamentals&lt;/b&gt;
-&lt;/p&gt;
 
 ---
 
